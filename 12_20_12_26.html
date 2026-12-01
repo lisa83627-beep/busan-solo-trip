@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>釜山冬日獨旅｜大海療癒美食與咖啡地圖 (12/20–12/26)</title>
+  <!-- Google Fonts: Noto Serif TC & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oceanDeep: '#163B5C',
+            horizonTeal: '#2A7B9B',
+            seaBreeze: '#56A3B8',
+            sunsetCoral: '#E58A65',
+            starGold: '#E8A838',
+            sandWarm: '#FAF6F0',
+            seaMistTop: '#F2F8FA',
+            seaMistBottom: '#F9FBFD',
+          },
+          fontFamily: {
+            serif: ['"Noto Serif TC"', 'serif'],
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          },
+          boxShadow: {
+            ocean: '0 10px 30px -8px rgba(22, 59, 92, 0.08), 0 4px 12px -4px rgba(42, 123, 155, 0.05)',
+            oceanHover: '0 18px 38px -10px rgba(22, 59, 92, 0.14), 0 8px 20px -6px rgba(42, 123, 155, 0.10)',
+            starredGlow: '0 12px 34px -6px rgba(232, 168, 56, 0.24), 0 4px 14px -4px rgba(229, 138, 101, 0.14)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background: linear-gradient(180deg, #F2F8FA 0%, #F9FBFD 45%, #FAF6F0 100%);
+      color: #163B5C;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-serif-title {
+      font-family: 'Noto Serif TC', serif;
+    }
+
+    /* Translucent Frosted Glass Card */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.89);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      border-radius: 20px;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(86, 163, 184, 0.48);
+    }
+
+    /* Starred Highlight Card */
+    .glass-card-starred {
+      background: linear-gradient(155deg, rgba(255, 252, 245, 0.96) 0%, rgba(255, 255, 255, 0.92) 60%, rgba(242, 248, 250, 0.92) 100%);
+      border: 1.5px solid rgba(232, 168, 56, 0.55);
+    }
+
+    .glass-card-starred:hover {
+      border-color: rgba(232, 168, 56, 0.9);
+    }
+
+    /* Highlight Pulse Animation when jumped from Itinerary */
+    @keyframes oceanPulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(232, 168, 56, 0.75);
+        border-color: #E8A838;
+      }
+      50% {
+        box-shadow: 0 0 0 14px rgba(232, 168, 56, 0);
+        border-color: #2A7B9B;
+      }
+      100% {
+        box-shadow: 0 10px 30px -8px rgba(22, 59, 92, 0.08);
+      }
+    }
+
+    .card-highlight-pulse {
+      animation: oceanPulse 1.8s ease-out 2;
+    }
+
+    /* Multi-layered SVG Ocean Wave Animations */
+    .wave-parallax > use {
+      animation: moveForever 25s cubic-bezier(0.55, 0.5, 0.45, 0.5) infinite;
+    }
+    .wave-parallax > use:nth-child(1) {
+      animation-delay: -2s;
+      animation-duration: 11s;
+    }
+    .wave-parallax > use:nth-child(2) {
+      animation-delay: -3s;
+      animation-duration: 16s;
+    }
+    .wave-parallax > use:nth-child(3) {
+      animation-delay: -4s;
+      animation-duration: 21s;
+    }
+    .wave-parallax > use:nth-child(4) {
+      animation-delay: -5s;
+      animation-duration: 28s;
+    }
+
+    @keyframes moveForever {
+      0% {
+        transform: translate3d(-90px, 0, 0);
+      }
+      100% {
+        transform: translate3d(85px, 0, 0);
+      }
+    }
+
+    /* Floating Light Particles */
+    @keyframes floatSparkle {
+      0%, 100% {
+        transform: translateY(0px) scale(1);
+        opacity: 0.35;
+      }
+      50% {
+        transform: translateY(-16px) scale(1.2);
+        opacity: 0.85;
+      }
+    }
+
+    .light-particle {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(168, 218, 232, 0.2) 70%, transparent 100%);
+      pointer-events: none;
+      animation: floatSparkle 6s ease-in-out infinite;
+    }
+
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F2F8FA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B8D8E3;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #56A3B8;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-seaBreeze/25 selection:text-oceanDeep">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Top Sticky Navigation Bar -->
+  <nav class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-seaBreeze/20 transition-all">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
+      <a href="#top" class="flex items-center gap-2 text-oceanDeep font-serif-title font-bold text-base sm:text-lg tracking-wide truncate">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-horizonTeal to-seaBreeze text-white text-sm shadow-sm">🌊</span>
+        <span class="truncate">釜山冬日獨旅地圖</span>
+      </a>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="#itinerary-section" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium text-oceanDeep/80 hover:text-horizonTeal hover:bg-seaMistTop transition">
+          🗓️ 七日食光節奏
+        </a>
+        <button onclick="openAddModal()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-sandWarm text-oceanDeep border border-sunsetCoral/40 hover:bg-sunsetCoral/15 transition">
+          <span>＋</span>
+          <span class="hidden sm:inline">補充地圖私藏店</span>
+          <span class="sm:hidden">新增</span>
+        </button>
+        <button onclick="togglePocketDrawer(true)" class="relative inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-oceanDeep text-white hover:bg-horizonTeal shadow-sm transition">
+          <span>❤️</span>
+          <span>我的獨旅口袋清單</span>
+          <span id="pocket-badge" class="ml-0.5 px-1.5 py-0.2 text-[11px] font-bold rounded-full bg-sunsetCoral text-white">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION: Ocean Healing Aesthetic -->
+  <header id="top" class="relative overflow-hidden bg-gradient-to-b from-[#D9EEF5] via-[#E8F4F8] to-[#F2F8FA] pt-12 pb-24 sm:pt-16 sm:pb-28">
+    <!-- Floating Light Particles -->
+    <div class="light-particle w-3 h-3 top-12 left-[12%]" style="animation-delay: 0s;"></div>
+    <div class="light-particle w-5 h-5 top-24 left-[28%]" style="animation-delay: 1.4s;"></div>
+    <div class="light-particle w-2.5 h-2.5 top-16 right-[22%]" style="animation-delay: 2.3s;"></div>
+    <div class="light-particle w-4 h-4 top-32 right-[14%]" style="animation-delay: 0.8s;"></div>
+    <div class="light-particle w-3 h-3 bottom-28 left-[18%]" style="animation-delay: 3.1s;"></div>
+    <div class="light-particle w-4 h-4 bottom-32 right-[30%]" style="animation-delay: 1.9s;"></div>
+
+    <!-- Subtle Coastal Sun Glow -->
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[540px] h-[300px] rounded-full bg-white/60 blur-3xl pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <!-- Trip Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-seaBreeze/30 text-horizonTeal text-xs sm:text-sm font-medium tracking-wider shadow-sm mb-5">
+        <span>✨</span>
+        <span>2026.12.20 — 12.26 · 釜山一人獨旅</span>
+      </div>
+
+      <!-- Main Title -->
+      <h1 class="font-serif-title text-3xl sm:text-5xl font-bold text-oceanDeep tracking-tight leading-snug mb-4">
+        海風與咖啡香的七日慢旅
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="text-sm sm:text-lg text-oceanDeep/80 max-w-2xl mx-auto leading-relaxed font-normal mb-7">
+        廣安里四日聽海 × 西面田浦二日漫步｜專為獨旅者精選的療癒餐桌與窗邊咖啡館
+      </p>
+
+      <!-- Source Map Link Pill -->
+      <div class="mb-8">
+        <a href="https://maps.app.goo.gl/SSn85dAAhbuPyCqN9?g_st=i" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 hover:bg-white text-xs sm:text-sm text-oceanDeep/90 border border-horizonTeal/25 shadow-sm transition group">
+          <span class="text-sunsetCoral">📍</span>
+          <span>開啟《釜山濟州 · 詩涵》Google 地圖</span>
+          <span class="text-horizonTeal group-hover:translate-x-0.5 transition-transform">↗</span>
+        </a>
+      </div>
+
+      <!-- Quick Stats Pills -->
+      <div class="grid grid-cols-3 gap-2.5 sm:gap-4 max-w-xl mx-auto">
+        <div class="glass-card py-3.5 px-2 sm:px-4 shadow-ocean">
+          <div id="stat-total-places" class="font-serif-title text-xl sm:text-2xl font-bold text-horizonTeal">21 間</div>
+          <div class="text-xs sm:text-sm text-oceanDeep/75 mt-0.5">精選獨旅好店</div>
+        </div>
+        <div class="glass-card py-3.5 px-2 sm:px-4 shadow-ocean">
+          <div class="font-serif-title text-xl sm:text-2xl font-bold text-oceanDeep">4 晚</div>
+          <div class="text-xs sm:text-sm text-oceanDeep/75 mt-0.5">廣安里聽海慢活</div>
+        </div>
+        <div class="glass-card py-3.5 px-2 sm:px-4 shadow-ocean">
+          <div class="font-serif-title text-xl sm:text-2xl font-bold text-sunsetCoral">2 晚</div>
+          <div class="text-xs sm:text-sm text-oceanDeep/75 mt-0.5">西面・田浦漫步</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Animated Multi-layered SVG Ocean Waves -->
+    <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none pointer-events-none">
+      <svg class="relative block w-full h-14 sm:h-20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+           viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+        <defs>
+          <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+        </defs>
+        <g class="wave-parallax">
+          <use xlink:href="#gentle-wave" x="48" y="0" fill="rgba(86, 163, 184, 0.22)" />
+          <use xlink:href="#gentle-wave" x="48" y="3" fill="rgba(42, 123, 155, 0.16)" />
+          <use xlink:href="#gentle-wave" x="48" y="5" fill="rgba(255, 255, 255, 0.55)" />
+          <use xlink:href="#gentle-wave" x="48" y="7" fill="#F3F9FB" />
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 pb-24 -mt-2 relative z-20">
+
+    <!-- SECTION 1: Interactive 12/20 - 12/26 Solo Itinerary Rhythm Guide -->
+    <section id="itinerary-section" class="mb-10">
+      <div class="glass-card p-5 sm:p-7 shadow-ocean">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+          <div>
+            <span class="inline-block text-xs font-semibold tracking-wider uppercase text-horizonTeal mb-1">SOLO RHYTHM GUIDE</span>
+            <h2 class="font-serif-title text-xl sm:text-2xl font-bold text-oceanDeep">12/20–12/26 獨旅食光節奏建議</h2>
+          </div>
+          <!-- Itinerary Phase Switcher -->
+          <div class="inline-flex p-1 rounded-full bg-seaMistTop border border-seaBreeze/25 self-start sm:self-auto">
+            <button id="tab-itin-gwangalli" onclick="switchItineraryTab('gwangalli')"
+                    class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition bg-oceanDeep text-white shadow-sm">
+              🌊 Day 1–4 廣安里 (12/20–23)
+            </button>
+            <button id="tab-itin-seomyeon" onclick="switchItineraryTab('seomyeon')"
+                    class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition text-oceanDeep/75 hover:text-oceanDeep">
+              🏙️ Day 5–7 西面田浦 (12/24–26)
+            </button>
+          </div>
+        </div>
+
+        <!-- Itinerary Content: Gwangalli (Day 1-4) -->
+        <div id="itin-panel-gwangalli" class="grid grid-cols-1 md:grid-cols-4 gap-3.5">
+          <div class="rounded-2xl bg-gradient-to-br from-[#F4FAFC] to-white p-4 border border-seaBreeze/25">
+            <div class="text-xs font-semibold text-horizonTeal mb-1">🌅 晨間海景手沖與窗景</div>
+            <p class="text-xs text-oceanDeep/75 leading-relaxed mb-3">睡到自然醒，挑一間正面廣安大橋的窗邊座位，看冬日海浪閃閃發光。</p>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="jumpToPlace(7)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">Raw & Sweet ↗</button>
+              <button onclick="jumpToPlace(8)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">뚜벅스 窗景咖啡 ↗</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#F4FAFC] to-white p-4 border border-seaBreeze/25">
+            <div class="text-xs font-semibold text-horizonTeal mb-1">☕ 午後茶香與頂樓夕陽</div>
+            <p class="text-xs text-oceanDeep/75 leading-relaxed mb-3">沿著沙灘散步吹海風，品嚐手作司康與靜謐茶飲，黃昏時登上頂樓看橘色晚霞。</p>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="jumpToPlace(9)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">차선책 次善策 ↗</button>
+              <button onclick="jumpToPlace(10)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">午後的紅茶 ↗</button>
+              <button onclick="jumpToPlace(11)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">Cafe Haute ↗</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#FAF6F0] to-white p-4 border border-sunsetCoral/25">
+            <div class="text-xs font-semibold text-sunsetCoral mb-1">🍲 一人零壓力暖心正餐</div>
+            <p class="text-xs text-oceanDeep/75 leading-relaxed mb-3">一個人也能自在享用熱騰騰一人釜飯、海景日式定食、單人醬蟹與百年鰻魚飯。</p>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="jumpToPlace(1)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-sunsetCoral/40 text-oceanDeep hover:bg-sunsetCoral hover:text-white transition">솔솥 一人釜飯 ↗</button>
+              <button onclick="jumpToPlace(2)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-sunsetCoral/40 text-oceanDeep hover:bg-sunsetCoral hover:text-white transition">하즈벤 定食 ↗</button>
+              <button onclick="jumpToPlace(4)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-sunsetCoral/40 text-oceanDeep hover:bg-sunsetCoral hover:text-white transition">單人醬蟹 ↗</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#F0F5F9] to-white p-4 border border-oceanDeep/15">
+            <div class="text-xs font-semibold text-oceanDeep mb-1">🌙 暖胃湯飯與家鄉味宵夜</div>
+            <p class="text-xs text-oceanDeep/75 leading-relaxed mb-3">海風吹冷了就喝一碗熱呼呼的24小時豬肉湯飯，或來碗熟悉的台式牛肉麵。</p>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="jumpToPlace(6)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-oceanDeep/25 text-oceanDeep hover:bg-oceanDeep hover:text-white transition">水邊最高豬肉湯飯 ↗</button>
+              <button onclick="jumpToPlace(3)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-oceanDeep/25 text-oceanDeep hover:bg-oceanDeep hover:text-white transition">고옥 鰻魚飯 ↗</button>
+              <button onclick="jumpToPlace(5)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-oceanDeep/25 text-oceanDeep hover:bg-oceanDeep hover:text-white transition">台式牛肉麵 ↗</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Itinerary Content: Seomyeon & Jeonpo (Day 5-7) -->
+        <div id="itin-panel-seomyeon" class="hidden grid-cols-1 md:grid-cols-4 gap-3.5">
+          <div class="rounded-2xl bg-gradient-to-br from-[#FFF9EB] to-white p-4 border border-starGold/50 shadow-xs">
+            <div class="text-xs font-bold text-[#B87A14] mb-1">⭐ 12/25 早上 10:00 準時衝！</div>
+            <p class="text-xs text-oceanDeep/80 leading-relaxed mb-3">詩涵星星推薦！12/25 週五 10:00 開門就去搶剛出爐的<strong>土耳其麵包</strong>（12/26 週六則為 11:00 開門）。</p>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="jumpToPlace(101)" class="text-xs px-2.5 py-1 rounded-full bg-starGold/20 border border-starGold text-oceanDeep font-semibold hover:bg-starGold hover:text-white transition">⭐ Diart 土耳其麵包 ↗</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#FFF9EB] to-white p-4 border border-starGold/50 shadow-xs">
+            <div class="text-xs font-bold text-[#B87A14] mb-1">⭐ 西面聖誕夜吧台微醺晚餐</div>
+            <p class="text-xs text-oceanDeep/80 leading-relaxed mb-3">詩涵星星推薦 4.8★ 高分餐酒館！坐 Counter 吧台吃精緻料理配冰啤酒，一人晚餐超享受。</p>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="jumpToPlace(102)" class="text-xs px-2.5 py-1 rounded-full bg-starGold/20 border border-starGold text-oceanDeep font-semibold hover:bg-starGold hover:text-white transition">⭐ Osipsa 餐酒館 ↗</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#F4FAFC] to-white p-4 border border-seaBreeze/25">
+            <div class="text-xs font-semibold text-horizonTeal mb-1">☕ 田浦咖啡街慢步巡禮</div>
+            <p class="text-xs text-oceanDeep/75 leading-relaxed mb-3">逛完田浦選物店，到北歐木質烘豆所、澳式早午餐或三層樓老倉庫咖啡館歇腳。</p>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="jumpToPlace(14)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">WERK Roasters ↗</button>
+              <button onclick="jumpToPlace(13)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">H.US Coffee ↗</button>
+              <button onclick="jumpToPlace(15)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-horizonTeal/30 text-oceanDeep hover:bg-horizonTeal hover:text-white transition">Vintage 38 ↗</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#FAF6F0] to-white p-4 border border-sunsetCoral/25">
+            <div class="text-xs font-semibold text-sunsetCoral mb-1">🍜 單人吧台油拌麵與湯飯</div>
+            <p class="text-xs text-oceanDeep/75 leading-relaxed mb-3">一人食零壓力的吧台油拌麵與傳統豬肉湯飯，肉食控也可挑離峰去釜山宅吃代烤肉。</p>
+            <div class="flex-wrap flex gap-1.5">
+              <button onclick="jumpToPlace(18)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-sunsetCoral/40 text-oceanDeep hover:bg-sunsetCoral hover:text-white transition">Kanda Soba ↗</button>
+              <button onclick="jumpToPlace(16)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-sunsetCoral/40 text-oceanDeep hover:bg-sunsetCoral hover:text-white transition">松亭三代湯飯 ↗</button>
+              <button onclick="jumpToPlace(12)" class="text-xs px-2.5 py-1 rounded-full bg-white border border-sunsetCoral/40 text-oceanDeep hover:bg-sunsetCoral hover:text-white transition">釜山宅烤肉 ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Multi-Dimension Filter & Search Bar -->
+    <section aria-label="篩選與搜尋" class="mb-8">
+      <div class="glass-card p-4 sm:p-6 shadow-ocean">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <!-- Primary Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-2" id="primary-filter-group">
+            <button data-filter="all" onclick="setPrimaryFilter('all')"
+                    class="primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-oceanDeep text-white shadow-sm">
+              全部好店 (<span id="count-all">21</span>)
+            </button>
+            <button data-filter="starred" onclick="setPrimaryFilter('starred')"
+                    class="primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition bg-[#FFF8E7] text-[#A86B10] border border-starGold/60 hover:bg-starGold/20">
+              ⭐ 詩涵星星推薦 (<span id="count-starred">2</span>)
+            </button>
+            <button data-filter="gwangalli" onclick="setPrimaryFilter('gwangalli')"
+                    class="primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-seaMistTop text-oceanDeep hover:bg-seaBreeze/20">
+              🌊 廣安里 (<span id="count-gwangalli">11</span>)
+            </button>
+            <button data-filter="seomyeon" onclick="setPrimaryFilter('seomyeon')"
+                    class="primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-seaMistTop text-oceanDeep hover:bg-seaBreeze/20">
+              🏙️ 西面・田浦 (<span id="count-seomyeon">10</span>)
+            </button>
+          </div>
+
+          <!-- Keyword Search Input -->
+          <div class="relative w-full lg:w-72">
+            <span class="absolute inset-y-0 left-3.5 flex items-center text-horizonTeal/70 pointer-events-none">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+              </svg>
+            </span>
+            <input id="search-input" type="text" oninput="handleSearchInput(this.value)"
+                   placeholder="搜尋店名、土耳其麵包、吧台、海景..."
+                   class="w-full pl-10 pr-9 py-2 rounded-full bg-white/90 border border-seaBreeze/35 text-sm text-oceanDeep placeholder:text-oceanDeep/45 focus:outline-none focus:border-horizonTeal focus:ring-2 focus:ring-horizonTeal/20 transition" />
+            <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute inset-y-0 right-3 flex items-center text-oceanDeep/45 hover:text-oceanDeep text-xs">
+              ✕
+            </button>
+          </div>
+        </div>
+
+        <!-- Secondary Type Pills -->
+        <div class="flex flex-wrap items-center gap-2 mt-4 pt-4 border-t border-seaBreeze/15" id="type-filter-group">
+          <span class="text-xs text-oceanDeep/55 mr-1">細分主題：</span>
+          <button data-type="all" onclick="setTypeFilter('all')"
+                  class="type-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition bg-horizonTeal text-white shadow-sm">
+            全部類型
+          </button>
+          <button data-type="cafe" onclick="setTypeFilter('cafe')"
+                  class="type-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition bg-white text-oceanDeep/80 border border-seaBreeze/30 hover:border-horizonTeal">
+            ☕ 療癒咖啡烘焙
+          </button>
+          <button data-type="restaurant" onclick="setTypeFilter('restaurant')"
+                  class="type-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition bg-white text-oceanDeep/80 border border-seaBreeze/30 hover:border-horizonTeal">
+            🍚 一人獨食正餐
+          </button>
+          <button data-type="soloFirst" onclick="setTypeFilter('soloFirst')"
+                  class="type-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition bg-white text-oceanDeep/80 border border-sunsetCoral/40 hover:border-sunsetCoral">
+            ✨ 一人零壓力
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Places Grid -->
+    <section aria-label="推薦店家列表">
+      <div class="flex items-center justify-between mb-4 px-1">
+        <p id="results-summary" class="text-xs sm:text-sm text-oceanDeep/75">
+          顯示全部 <span class="font-semibold text-oceanDeep">21</span> 間精選地點
+        </p>
+        <p class="text-xs text-oceanDeep/55 hidden sm:block">點擊卡片可查看完整營業時間、獨旅攻略與 Google Maps 導航</p>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="places-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered dynamically via JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="hidden glass-card p-12 text-center my-6">
+        <div class="text-4xl mb-3">🌊</div>
+        <h3 class="font-serif-title text-lg font-bold text-oceanDeep mb-1">沒有找到符合條件的店鋪</h3>
+        <p class="text-sm text-oceanDeep/65 mb-4">試試看切換篩選標籤或清除搜尋關鍵字，重新探索釜山的海風與咖啡香。</p>
+        <button onclick="resetAllFilters()" class="px-5 py-2 rounded-full bg-horizonTeal text-white text-sm font-medium hover:bg-oceanDeep transition">
+          重置所有篩選
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-seaBreeze/20 bg-white/60 backdrop-blur-sm py-8 px-4 text-center">
+    <div class="max-w-3xl mx-auto">
+      <p class="font-serif-title text-oceanDeep font-semibold text-base mb-1">願你在冬日的釜山海邊與街角，擁有最溫柔的獨處時光</p>
+      <p class="text-xs text-oceanDeep/60">2026.12.20 – 12.26 · 廣安里 4 晚 × 西面 2 晚 ｜ 整理自《釜山濟州 · 詩涵》個人地圖</p>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: Place Detail Modal -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-oceanDeep/45 backdrop-blur-sm" onclick="closeDetailModal(event)">
+    <div class="relative w-full max-w-lg rounded-[24px] bg-white shadow-2xl border border-seaBreeze/30 overflow-hidden transform transition-all" onclick="event.stopPropagation()">
+      <!-- Top Decorative Ocean Header -->
+      <div class="bg-gradient-to-r from-[#E4F3F8] via-[#EEF7FA] to-[#FAF6F0] px-6 py-5 border-b border-seaBreeze/20 flex items-start justify-between gap-3">
+        <div>
+          <div id="modal-badges" class="flex flex-wrap items-center gap-1.5 mb-2"></div>
+          <h3 id="modal-title" class="font-serif-title text-xl sm:text-2xl font-bold text-oceanDeep leading-snug"></h3>
+          <p id="modal-subtitle" class="text-xs sm:text-sm text-horizonTeal font-medium mt-0.5"></p>
+        </div>
+        <button onclick="closeDetailModal()" class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-oceanDeep flex items-center justify-center shadow-sm transition shrink-0" aria-label="關閉">
+          ✕
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-4 max-h-[75vh] overflow-y-auto">
+        <!-- Highlight Badges inside Modal (e.g. 土耳其麵包必點 / 早上 10:00 就要去) -->
+        <div id="modal-special-tags" class="hidden flex-wrap gap-2"></div>
+
+        <!-- Solo Note Highlight Box -->
+        <div class="rounded-2xl bg-gradient-to-br from-[#F2F8FA] to-[#FAF6F0] p-4 border border-seaBreeze/25">
+          <div class="flex items-center gap-1.5 text-xs font-bold text-horizonTeal mb-1.5">
+            <span>🫧</span>
+            <span>獨旅者筆記 & 用餐氛圍</span>
+          </div>
+          <p id="modal-solo-note" class="text-sm text-oceanDeep/90 leading-relaxed"></p>
+        </div>
+
+        <!-- Signature Menu -->
+        <div>
+          <div class="text-xs font-bold text-oceanDeep/60 uppercase tracking-wider mb-1.5">推薦必點 / 招牌特色</div>
+          <p id="modal-signature" class="text-sm text-oceanDeep font-medium leading-relaxed bg-sandWarm/70 px-3.5 py-2.5 rounded-xl border border-sunsetCoral/20"></p>
+        </div>
+
+        <!-- Hours & Address -->
+        <div class="space-y-2.5 pt-1 text-sm">
+          <div class="flex items-start gap-2.5">
+            <span class="text-horizonTeal mt-0.5">🕒</span>
+            <div>
+              <span class="text-xs text-oceanDeep/55 block">營業時間</span>
+              <span id="modal-hours" class="text-oceanDeep font-medium"></span>
+            </div>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <span class="text-sunsetCoral mt-0.5">📍</span>
+            <div class="flex-1">
+              <span class="text-xs text-oceanDeep/55 block">店家地址</span>
+              <span id="modal-address" class="text-oceanDeep font-medium break-all"></span>
+              <button onclick="copyModalAddress()" class="ml-2 inline-flex items-center px-2 py-0.5 rounded-md bg-seaMistTop hover:bg-seaBreeze/25 text-[11px] text-horizonTeal font-medium transition">
+                複製地址
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer Actions -->
+      <div class="px-6 py-4 bg-seaMistBottom border-t border-seaBreeze/20 flex flex-wrap items-center justify-between gap-2.5">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="modal-star-btn" onclick="toggleStarFromModal()" class="px-3 py-2 rounded-full text-xs font-medium border transition flex items-center gap-1">
+            <!-- Dynamic -->
+          </button>
+          <button id="modal-fav-btn" onclick="toggleFavoriteFromModal()" class="px-3 py-2 rounded-full text-xs font-medium border transition flex items-center gap-1">
+            <!-- Dynamic -->
+          </button>
+          <button id="modal-visit-btn" onclick="toggleVisitedFromModal()" class="px-3 py-2 rounded-full text-xs font-medium border transition flex items-center gap-1">
+            <!-- Dynamic -->
+          </button>
+        </div>
+        <a id="modal-maps-link" href="#" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-oceanDeep hover:bg-horizonTeal text-white text-xs sm:text-sm font-medium shadow-sm transition">
+          <span>🗺️</span>
+          <span>在 Google Maps 開啟</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Add Custom Place from 《釜山濟州 · 詩涵》 Map -->
+  <div id="add-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-oceanDeep/45 backdrop-blur-sm" onclick="closeAddModal(event)">
+    <div class="relative w-full max-w-md rounded-[24px] bg-white shadow-2xl border border-seaBreeze/30 overflow-hidden" onclick="event.stopPropagation()">
+      <div class="bg-gradient-to-r from-[#E4F3F8] to-[#FAF6F0] px-6 py-4 border-b border-seaBreeze/20 flex items-center justify-between">
+        <div>
+          <h3 class="font-serif-title text-lg font-bold text-oceanDeep">＋ 補充地圖私藏店</h3>
+          <p class="text-xs text-oceanDeep/65">從《釜山濟州 · 詩涵》地圖加入更多好店</p>
+        </div>
+        <button onclick="closeAddModal()" class="w-8 h-8 rounded-full bg-white/80 hover:bg-white text-oceanDeep flex items-center justify-center shadow-sm">✕</button>
+      </div>
+
+      <form id="add-place-form" onsubmit="handleAddPlace(event)" class="p-6 space-y-3.5 max-h-[78vh] overflow-y-auto">
+        <div>
+          <label class="block text-xs font-semibold text-oceanDeep mb-1">店名 *</label>
+          <input required name="name" type="text" placeholder="例如：海雲台海景咖啡 / 豬肉湯飯"
+                 class="w-full px-3.5 py-2 rounded-xl border border-seaBreeze/40 text-sm focus:outline-none focus:border-horizonTeal" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-oceanDeep mb-1">所在區域 *</label>
+            <select name="area" class="w-full px-3 py-2 rounded-xl border border-seaBreeze/40 text-sm bg-white focus:outline-none focus:border-horizonTeal">
+              <option value="gwangalli">🌊 廣安里 Gwangalli</option>
+              <option value="seomyeon">🏙️ 西面・田浦 Seomyeon</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-oceanDeep mb-1">類型 *</label>
+            <select name="category" class="w-full px-3 py-2 rounded-xl border border-seaBreeze/40 text-sm bg-white focus:outline-none focus:border-horizonTeal">
+              <option value="cafe">☕ 療癒咖啡烘焙</option>
+              <option value="restaurant">🍚 一人獨食正餐</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-oceanDeep mb-1">副標分類（如：咖啡・烘焙 / 餐酒・正餐）</label>
+          <input name="subCategory" type="text" placeholder="咖啡・甜點"
+                 class="w-full px-3.5 py-2 rounded-xl border border-seaBreeze/40 text-sm focus:outline-none focus:border-horizonTeal" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-oceanDeep mb-1">地址或 Google Maps 連結 *</label>
+          <input required name="address" type="text" placeholder="例如：Busan, Suyeong-gu..."
+                 class="w-full px-3.5 py-2 rounded-xl border border-seaBreeze/40 text-sm focus:outline-none focus:border-horizonTeal" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-oceanDeep mb-1">營業時間</label>
+          <input name="hours" type="text" placeholder="10:00 - 20:00"
+                 class="w-full px-3.5 py-2 rounded-xl border border-seaBreeze/40 text-sm focus:outline-none focus:border-horizonTeal" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-oceanDeep mb-1">招牌必點</label>
+          <input name="signature" type="text" placeholder="土耳其麵包、手沖拿鐵"
+                 class="w-full px-3.5 py-2 rounded-xl border border-seaBreeze/40 text-sm focus:outline-none focus:border-horizonTeal" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-oceanDeep mb-1">獨旅推薦理由</label>
+          <textarea name="soloNote" rows="2" placeholder="一個人坐窗邊或吧台很療癒..."
+                    class="w-full px-3.5 py-2 rounded-xl border border-seaBreeze/40 text-sm focus:outline-none focus:border-horizonTeal"></textarea>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 pt-1">
+          <label class="flex items-center gap-2 cursor-pointer">
+            <input name="starred" type="checkbox" class="w-4 h-4 rounded text-starGold focus:ring-starGold" />
+            <span class="text-xs font-semibold text-[#A86B10]">⭐ 標記為「詩涵星星推薦」</span>
+          </label>
+          <label class="flex items-center gap-2 cursor-pointer">
+            <input name="soloFirst" type="checkbox" checked class="w-4 h-4 rounded text-sunsetCoral focus:ring-sunsetCoral" />
+            <span class="text-xs font-medium text-oceanDeep">✨ 一人零壓力</span>
+          </label>
+        </div>
+
+        <div class="pt-3 flex items-center justify-end gap-2">
+          <button type="button" onclick="closeAddModal()" class="px-4 py-2 rounded-full text-xs font-medium text-oceanDeep/70 hover:bg-seaMistTop">取消</button>
+          <button type="submit" class="px-5 py-2 rounded-full text-xs sm:text-sm font-medium bg-horizonTeal hover:bg-oceanDeep text-white shadow-sm transition">
+            加入地圖清單
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- DRAWER: 我的獨旅口袋清單 (Saved Pocket List Drawer) -->
+  <div id="pocket-drawer-overlay" class="fixed inset-0 z-50 hidden bg-oceanDeep/40 backdrop-blur-xs transition-opacity" onclick="togglePocketDrawer(false)">
+    <aside class="absolute top-0 right-0 h-full w-full max-w-md bg-[#F8FCFD] shadow-2xl border-l border-seaBreeze/30 flex flex-col" onclick="event.stopPropagation()">
+      <!-- Drawer Header -->
+      <div class="px-6 py-5 bg-white border-b border-seaBreeze/20 flex items-center justify-between">
+        <div>
+          <h3 class="font-serif-title text-lg font-bold text-oceanDeep flex items-center gap-2">
+            <span>❤️</span>
+            <span>我的獨旅口袋清單</span>
+          </h3>
+          <p id="pocket-summary-text" class="text-xs text-oceanDeep/65 mt-0.5">已收藏 0 間 · 已踩點 0 間</p>
+        </div>
+        <button onclick="togglePocketDrawer(false)" class="w-8 h-8 rounded-full bg-seaMistTop hover:bg-seaBreeze/25 text-oceanDeep flex items-center justify-center">✕</button>
+      </div>
+
+      <!-- Drawer Body -->
+      <div id="pocket-list-container" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Drawer Footer -->
+      <div class="p-4 bg-white border-t border-seaBreeze/20 flex items-center justify-between gap-2">
+        <button onclick="copyPocketSummary()" class="flex-1 py-2.5 px-4 rounded-full bg-oceanDeep hover:bg-horizonTeal text-white text-xs sm:text-sm font-medium transition shadow-sm">
+          📋 一鍵複製口袋清單分享給旅伴
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. CURATED DATASET: All 21 Places (2 Starred Featured + 11 Gwangalli + 8 Seomyeon/Jeonpo)
+    // =========================================================================
+    const INITIAL_PLACES = [
+      // --- ⭐ 詩涵星星推薦・西面・田浦 TOP 2 FEATURED ---
+      {
+        id: 101,
+        name: "Diart (디아트)",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "cafe",
+        subCategory: "咖啡・烘焙",
+        starred: true,
+        soloFirst: true,
+        rating: "4.6★",
+        highlightBadges: [
+          { icon: "🥖", text: "土耳其麵包必點", style: "coral" },
+          { icon: "⏰", text: "早上 10:00 就要去", style: "gold" }
+        ],
+        address: "337-11 Jeonpo-dong, Busanjin District, Busan (田浦洞 337-11)",
+        hours: "週二～週五、週日 10:00–20:00｜週六 11:00–20:00｜週一公休（12/25 週五 10:00 準時開門就能衝，若 12/26 週六去則是 11:00 開門喔！）",
+        signature: "剛出爐招牌土耳其麵包、精品手沖咖啡、溫熱茶飲",
+        soloNote: "詩涵星星推薦的田浦寶藏咖啡烘焙店！一開門就去搶剛出爐的招牌土耳其麵包，外酥內軟帶有迷人麥香，搭配手沖咖啡或茶飲，就是西面田浦早晨最幸福的獨旅儀式。",
+        mapsUrl: "https://maps.app.goo.gl/xmB5YP6qTeyNcRG99?g_st=ic"
+      },
+      {
+        id: 102,
+        name: "Osipsa (오십사 / 514)",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "restaurant",
+        subCategory: "餐酒・正餐",
+        starred: true,
+        soloFirst: true,
+        rating: "4.8★",
+        highlightBadges: [
+          { icon: "⭐", text: "詩涵星星推薦", style: "gold" },
+          { icon: "🪑", text: "吧台座位・一人小酌友善", style: "teal" }
+        ],
+        address: "16 Jungang-daero 692beon-gil, Busanjin District, Busan (西面站步行圈・대한프라자 1樓)",
+        hours: "週一～週四 11:00–14:30、16:00–23:00｜週五 11:00–14:30、16:00–24:00｜週六 16:00–24:00｜週日 16:00–23:00",
+        signature: "主廚精緻下酒料理、季節創意餐酒菜色、冰鎮生啤與特調",
+        soloNote: "詩涵星星推薦的高質感西面料理餐酒館（Google 4.8 高分）！店內設有舒適的 Counter 吧台座位，一個人晚上想好好吃頓精緻晚餐、配杯冰啤酒微醺放鬆也完全零壓力。",
+        mapsUrl: "https://maps.app.goo.gl/MuY4PjJ4bUhh52Aj8?g_st=ic"
+      },
+
+      // --- 🌊 廣安里 Gwangalli (11) ---
+      {
+        id: 1,
+        name: "솔솥 廣安店一人釜飯 (Solsot)",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・韓式釜飯",
+        starred: false,
+        soloFirst: true,
+        address: "78 Gwangnam-ro, Suyeong-gu, Busan",
+        hours: "11:00 - 21:00",
+        signature: "鮑魚鍋飯、牛排鍋飯、鮭魚鍋飯、自製塔塔醬炸蝦",
+        soloNote: "一人一鍋精緻韓式釜飯定食，最後還能倒入高湯做成鍋巴湯飯，距離廣安里海水浴場步行即達，獨旅吃熱騰騰鍋飯最溫暖。"
+      },
+      {
+        id: 2,
+        name: "하즈벤 海景日式定食 (Hazuben)",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・海景定食",
+        starred: false,
+        soloFirst: true,
+        address: "Gwanganhaebyeon-ro, Suyeong-gu, Busan (廣安里海邊正面景觀)",
+        hours: "11:30 - 21:00 (午休 15:00 - 17:00)",
+        signature: "海景炸豬排定食、生魚片海鮮丼、手作日式小鉢套餐",
+        soloNote: "正面對著廣安大橋與大海的日式定食屋，一人一套餐盤擺盤精緻，邊看冬日海浪邊享用熱騰騰定食，完全不會感到尷尬。"
+      },
+      {
+        id: 3,
+        name: "고옥 百年老屋鰻魚飯 (Gook)",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・炭烤鰻魚三吃",
+        starred: false,
+        soloFirst: true,
+        address: "12 Suyeong-ro 408beon-gil, Suyeong-gu, Busan (南川洞百年老屋)",
+        hours: "11:30 - 21:00 (午休 15:00 - 17:00)",
+        signature: "名古屋風味炭烤鰻魚飯三吃 (히츠마부시)",
+        soloNote: "位於廣安里鄰近南川洞的百年靜謐老宅，一人一份木桶鰻魚飯可體驗原味、佐蔥花山葵、高湯茶泡飯三種吃法，儀式感滿分。"
+      },
+      {
+        id: 4,
+        name: "이하정간장게장 單人醬蟹定食",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・韓式醬蟹",
+        starred: false,
+        soloFirst: true,
+        address: "Suyeong-gu, Busan (廣安里・水營區鄰近)",
+        hours: "11:00 - 21:00",
+        signature: "招牌醬油醃蟹一人定食、海帶湯與多道韓式小菜",
+        soloNote: "許多醬蟹名店需要兩人起點，這間貼心提供單人醬蟹定食，蟹膏鮮甜不死鹹，讓獨旅者也能豪邁配白飯大啖釜山海味。"
+      },
+      {
+        id: 5,
+        name: "廣安里台式牛肉麵 (영강가 永康街)",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・台式暖心麵食",
+        starred: false,
+        soloFirst: true,
+        address: "10 Gwanganhaebyeon-ro 277beon-gil, Suyeong-gu, Busan",
+        hours: "11:00 - 15:00, 16:00 - 21:30",
+        signature: "紅燒牛肉麵、擔擔麵、麻婆豆腐飯",
+        soloNote: "藏身廣安海邊巷弄的人氣小館，單碗麵食份量剛好，想念熟悉的家鄉熱湯時一個人走進去毫無負擔。"
+      },
+      {
+        id: 6,
+        name: "수변최고돼지국밥 水邊最高豬肉湯飯",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・24小時豬肉湯飯",
+        starred: false,
+        soloFirst: true,
+        address: "9-32 Gwanganhaebyeon-ro 370beon-gil, Suyeong-gu, Busan (民樂水邊公園旁)",
+        hours: "24 小時營業",
+        signature: "松阪豬頸肉湯飯 (항정국밥)、招牌豬肉湯飯",
+        soloNote: "釜山必吃的在地靈魂美食！24 小時營業，一個人隨時都能來一碗滾燙濃郁的豬肉湯飯，冬日海邊散步後喝一口全身都暖起來。"
+      },
+      {
+        id: 7,
+        name: "Raw & Sweet 廣安海景手沖",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・海景手沖",
+        starred: false,
+        soloFirst: true,
+        address: "Gwanganhaebyeon-ro, Suyeong-gu, Busan",
+        hours: "10:00 - 22:00",
+        signature: "單品手沖咖啡、海鹽焦糖拿鐵、手作甜點",
+        soloNote: "面對廣安里海灘的靜謐手沖咖啡店，空間簡約溫柔，很適合點一杯熱手沖坐在窗邊看海放空。"
+      },
+      {
+        id: 8,
+        name: "뚜벅스 廣安大橋窗景咖啡 (Ttubucks)",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・大橋窗景",
+        starred: false,
+        soloFirst: true,
+        address: "239 Gwanganhaebyeon-ro, Suyeong-gu, Busan",
+        hours: "10:00 - 23:00",
+        signature: "窗景特調拿鐵、手工餅乾與磅蛋糕",
+        soloNote: "擁有絕佳全景落地窗視角，廣安大橋與整片湛藍海岸線就在眼前，一個人發呆、聽音樂或看書都極度療癒。"
+      },
+      {
+        id: 9,
+        name: "차선책 次善策靜謐茶咖 (Chaseonchaek)",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・韓式茶屋",
+        starred: false,
+        soloFirst: true,
+        address: "237 Gwanganhaebyeon-ro, 8F, Suyeong-gu, Busan",
+        hours: "11:00 - 22:00",
+        signature: "韓國傳統花草熱茶、黑芝麻拿鐵、韓式和菓子茶點",
+        soloNote: "位於高樓層的海景茶室，氛圍沉靜優雅、不吵雜，捧著溫熱茶杯俯瞰廣安里海浪，是獨旅沉淀心靈的秘密角落。"
+      },
+      {
+        id: 10,
+        name: "오후의홍차 午後的紅茶司康",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・英式紅茶司康",
+        starred: false,
+        soloFirst: true,
+        address: "179-13 Millak-dong, Suyeong-gu, Busan",
+        hours: "11:00 - 21:00",
+        signature: "現烤奶油司康佐果醬、伯爵奶茶、大吉嶺熱紅茶",
+        soloNote: "溫馨歐風木質裝潢與滿滿茶香，點一組司康配熱紅茶，就像在海邊小鎮度過悠閒的午後時光。"
+      },
+      {
+        id: 11,
+        name: "Cafe Haute 廣安頂樓夕陽咖啡 (카페 오뜨)",
+        area: "gwangalli",
+        areaLabel: "廣安里 Gwangalli",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・頂樓露台夕陽",
+        starred: false,
+        soloFirst: false,
+        address: "209 Gwanganhaebyeon-ro, Suyeong-gu, Busan",
+        hours: "週日至週五 09:00 - 24:00 / 週六 09:00 - 01:00",
+        signature: "濟州抹茶拿鐵、巧克力塔、手作切片蛋糕",
+        soloNote: "擁有多層樓與三樓露台、頂樓天台，空間寬敞不擁擠，日落時分上頂樓吹海風看粉橘色夕陽與大橋點燈非常浪漫。"
+      },
+
+      // --- 🏙️ 西面・田浦 Seomyeon / Jeonpo (8 more, total 10 with starred) ---
+      {
+        id: 12,
+        name: "西面釜山宅代烤肉 (부산댁)",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・職人代烤肉",
+        starred: false,
+        soloFirst: false,
+        address: "Seomyeon, Busanjin District, Busan (西面商圈步行圈)",
+        hours: "16:00 - 24:00",
+        signature: "熟成厚切五花肉、豬頸肉、大醬湯與冷麵",
+        soloNote: "全程專人桌邊代烤免動手（⚠️ 貼心提醒：韓國烤肉多為 2–3 份肉品起點，建議食量足夠或避開尖峰時段前往大快朵頤）。"
+      },
+      {
+        id: 13,
+        name: "H.US Coffee 澳式早午餐",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・澳式早午餐",
+        starred: false,
+        soloFirst: true,
+        address: "Jeonpo-dong, Busanjin District, Busan (田浦咖啡街區)",
+        hours: "10:00 - 21:00",
+        signature: "澳式小白咖啡 (Flat White)、酸種麵包早午餐盤、手作甜點",
+        soloNote: "充滿陽光感的澳式咖啡館，單人座位友善、音樂輕快，適合睡飽後一個人來份營養滿滿的早午餐。"
+      },
+      {
+        id: 14,
+        name: "WERK Roasters 北歐木質烘豆所",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・自家烘焙",
+        starred: false,
+        soloFirst: true,
+        address: "Jeonpo-daero, Busanjin District, Busan (田浦站步行圈)",
+        hours: "10:00 - 20:00",
+        signature: "自家烘焙單品手沖、燕麥奶拿鐵、濾掛咖啡豆伴手禮",
+        soloNote: "田浦極具代表性的專業烘豆所，北歐極簡木質空間氛圍極佳，喝完喜歡還能順手買幾包掛耳咖啡帶回台灣。"
+      },
+      {
+        id: 15,
+        name: "Vintage 38 三層樓老倉庫咖啡",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・老倉庫甜點",
+        starred: false,
+        soloFirst: true,
+        address: "38 Jeonpo-daero 199beon-gil, Busanjin District, Busan",
+        hours: "10:00 - 23:00",
+        signature: "火腿起司鹽可頌、肉桂拿鐵、多款手作塔類蛋糕",
+        soloNote: "由老倉庫改建的三層樓復古咖啡館，除了一般座位還有懶骨頭區，是一個人也能完全放鬆發呆、整理照片的秘密基地。"
+      },
+      {
+        id: 16,
+        name: "송정3대국밥 松亭三代豬肉湯飯",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・西面湯飯一條街",
+        starred: false,
+        soloFirst: true,
+        address: "33 Seomyeon-ro 68beon-gil, Busanjin District, Busan (西面豬肉湯飯街)",
+        hours: "24 小時營業",
+        signature: "傳統三代豬肉湯飯、血腸湯飯、韭菜蝦醬調味",
+        soloNote: "西面湯飯一條街的老字號名店，翻桌快且單人用餐比例極高，24 小時隨時都能一個人進去吃碗暖呼呼的湯飯。"
+      },
+      {
+        id: 17,
+        name: "Upper East 田浦甜點咖啡",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・美式復古甜點",
+        starred: false,
+        soloFirst: true,
+        address: "Jeonpo-dong, Busanjin District, Busan (田浦咖啡街)",
+        hours: "12:00 - 22:00",
+        signature: "手工奶油派、焦糖布丁、香草冰淇淋拿鐵",
+        soloNote: "帶點紐約上東區復古氣息的甜點小店，甜點精緻不膩口，適合下午逛累田浦選物店時一個人進來補充糖分。"
+      },
+      {
+        id: 18,
+        name: "칸다소바 Kanda Soba 單人吧台油拌麵",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "restaurant",
+        subCategory: "一人獨食正餐・吧台日式拌麵",
+        starred: false,
+        soloFirst: true,
+        address: "Busanjin District, Busan (西面・田浦商圈)",
+        hours: "11:30 - 21:30",
+        signature: "東京風濃厚油拌麵 (마제소바)、半熟蛋叉燒拌麵、最後免費加一小口白飯拌醬",
+        soloNote: "全吧台座位設計加上自助點餐機，完全是為一人食而生的神級餐廳，吃完麵還能請店員加一小口飯把精華肉燥醬汁拌光！"
+      },
+      {
+        id: 19,
+        name: "Matin Coffee Roasters 二樓老宅烘豆館",
+        area: "seomyeon",
+        areaLabel: "西面・田浦 Seomyeon",
+        category: "cafe",
+        subCategory: "療癒咖啡烘焙・老宅烘豆",
+        starred: false,
+        soloFirst: true,
+        address: "Seojeon-ro, Busanjin District, Busan (西面・田浦交界)",
+        hours: "11:00 - 21:00",
+        signature: "招牌奶油拿鐵、手沖單品、可麗露與瑪德蓮",
+        soloNote: "隱身二樓的紅磚老宅烘豆咖啡館，採光通透且空間寬敞，點杯招牌拿鐵配可麗露，享受西面鬧區裡難得的靜謐。"
+      }
+    ];
+
+    // =========================================================================
+    // 2. APPLICATION STATE & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEYS = {
+      CUSTOM_PLACES: 'busan_solo_custom_places_v2',
+      FAVORITES: 'busan_solo_favorites_v2',
+      VISITED: 'busan_solo_visited_v2',
+      STAR_OVERRIDES: 'busan_solo_stars_v2'
+    };
+
+    let state = {
+      places: [],
+      favorites: [],
+      visited: [],
+      starOverrides: {}, // { [id]: boolean }
+      primaryFilter: 'all', // 'all' | 'starred' | 'gwangalli' | 'seomyeon'
+      typeFilter: 'all',    // 'all' | 'cafe' | 'restaurant' | 'soloFirst'
+      searchQuery: '',
+      activeModalPlaceId: null
+    };
+
+    function loadState() {
+      try {
+        const customPlaces = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_PLACES) || '[]');
+        const favorites = JSON.parse(localStorage.getItem(STORAGE_KEYS.FAVORITES) || '[]');
+        const visited = JSON.parse(localStorage.getItem(STORAGE_KEYS.VISITED) || '[]');
+        const starOverrides = JSON.parse(localStorage.getItem(STORAGE_KEYS.STAR_OVERRIDES) || '{}');
+
+        state.starOverrides = (starOverrides && typeof starOverrides === 'object') ? starOverrides : {};
+        state.places = [...INITIAL_PLACES, ...customPlaces].map(p => ({
+          ...p,
+          starred: Object.prototype.hasOwnProperty.call(state.starOverrides, p.id)
+            ? state.starOverrides[p.id]
+            : Boolean(p.starred)
+        }));
+        state.favorites = Array.isArray(favorites) ? favorites : [];
+        state.visited = Array.isArray(visited) ? visited : [];
+      } catch (err) {
+        console.error('Failed to read localStorage:', err);
+        state.places = [...INITIAL_PLACES];
+        state.favorites = [];
+        state.visited = [];
+        state.starOverrides = {};
+      }
+    }
+
+    function saveState() {
+      try {
+        const customPlaces = state.places.filter(p => p.isCustom);
+        localStorage.setItem(STORAGE_KEYS.CUSTOM_PLACES, JSON.stringify(customPlaces));
+        localStorage.setItem(STORAGE_KEYS.FAVORITES, JSON.stringify(state.favorites));
+        localStorage.setItem(STORAGE_KEYS.VISITED, JSON.stringify(state.visited));
+        localStorage.setItem(STORAGE_KEYS.STAR_OVERRIDES, JSON.stringify(state.starOverrides));
+      } catch (err) {
+        console.error('Failed to write localStorage:', err);
+      }
+    }
+
+    // =========================================================================
+    // 3. HELPER UTILITIES
+    // =========================================================================
+    function getGoogleMapsUrl(place) {
+      if (place.mapsUrl) return place.mapsUrl;
+      if (place.address && /^https?:\/\//i.test(place.address.trim())) {
+        return place.address.trim();
+      }
+      const query = encodeURIComponent(`${place.name} ${place.address}`);
+      return `https://www.google.com/maps/search/?api=1&query=${query}`;
+    }
+
+    function showToast(message, icon = '🌊') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto flex items-center gap-2 px-4 py-2.5 rounded-full bg-oceanDeep/95 text-white text-xs sm:text-sm shadow-lg backdrop-blur-md transform transition-all duration-300 translate-y-2 opacity-0';
+      toast.innerHTML = `<span>${icon}</span><span>${message}</span>`;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', '-translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 2500);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function getHighlightBadgeClasses(style) {
+      if (style === 'coral') {
+        return 'bg-[#FFF0EA] text-[#C85328] border border-sunsetCoral/50 font-bold';
+      }
+      if (style === 'gold') {
+        return 'bg-[#FFF7E0] text-[#9E6308] border border-starGold/70 font-bold';
+      }
+      return 'bg-[#E5F4F8] text-oceanDeep border border-horizonTeal/40 font-semibold';
+    }
+
+    // =========================================================================
+    // 4. FILTERING & RENDERING CARDS
+    // =========================================================================
+    function updateCounts() {
+      const total = state.places.length;
+      const starredCount = state.places.filter(p => p.starred).length;
+      const gwangalliCount = state.places.filter(p => p.area === 'gwangalli').length;
+      const seomyeonCount = state.places.filter(p => p.area === 'seomyeon').length;
+
+      document.getElementById('count-all').textContent = total;
+      document.getElementById('count-starred').textContent = starredCount;
+      document.getElementById('count-gwangalli').textContent = gwangalliCount;
+      document.getElementById('count-seomyeon').textContent = seomyeonCount;
+      document.getElementById('stat-total-places').textContent = `${total} 間`;
+      document.getElementById('pocket-badge').textContent = state.favorites.length;
+    }
+
+    function getFilteredPlaces() {
+      const filtered = state.places.filter(place => {
+        // Primary filter
+        if (state.primaryFilter === 'starred' && !place.starred) {
+          return false;
+        }
+        if (state.primaryFilter === 'gwangalli' && place.area !== 'gwangalli') {
+          return false;
+        }
+        if (state.primaryFilter === 'seomyeon' && place.area !== 'seomyeon') {
+          return false;
+        }
+
+        // Secondary Type filter
+        if (state.typeFilter === 'cafe' && place.category !== 'cafe') {
+          return false;
+        }
+        if (state.typeFilter === 'restaurant' && place.category !== 'restaurant') {
+          return false;
+        }
+        if (state.typeFilter === 'soloFirst' && !place.soloFirst) {
+          return false;
+        }
+
+        // Keyword search
+        if (state.searchQuery.trim() !== '') {
+          const q = state.searchQuery.trim().toLowerCase();
+          const specialTagTexts = (place.highlightBadges || []).map(b => b.text).join(' ');
+          const haystack = [
+            place.name,
+            place.subCategory,
+            place.areaLabel,
+            place.signature,
+            place.soloNote,
+            place.address,
+            place.hours,
+            specialTagTexts,
+            place.starred ? '詩涵星星推薦 星星' : ''
+          ].join(' ').toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+
+      // Keep starred places prominently surfaced first within any view
+      return filtered.sort((a, b) => {
+        if (a.starred !== b.starred) return a.starred ? -1 : 1;
+        return 0;
+      });
+    }
+
+    function renderPlaces() {
+      updateCounts();
+      const grid = document.getElementById('places-grid');
+      const emptyState = document.getElementById('empty-state');
+      const summaryEl = document.getElementById('results-summary');
+      const filtered = getFilteredPlaces();
+
+      summaryEl.innerHTML = `顯示 <span class="font-semibold text-oceanDeep">${filtered.length}</span> 間精選地點` +
+        (state.favorites.length > 0 ? ` · 已收藏 <span class="font-semibold text-sunsetCoral">${state.favorites.length}</span> 間` : '');
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(place => {
+        const isFav = state.favorites.includes(place.id);
+        const isVisited = state.visited.includes(place.id);
+        const isGwangalli = place.area === 'gwangalli';
+        const isStarred = Boolean(place.starred);
+        const specialBadges = Array.isArray(place.highlightBadges) ? place.highlightBadges : [];
+
+        return `
+          <article id="place-card-${place.id}" onclick="openDetailModal(${place.id})"
+                   class="glass-card ${isStarred ? 'glass-card-starred shadow-starredGlow' : 'shadow-ocean'} hover:shadow-oceanHover p-5 flex flex-col justify-between cursor-pointer relative group ${isVisited ? 'ring-1 ring-horizonTeal/40' : ''}">
+            <div>
+              <!-- Top Badges & Star / Heart Action Buttons -->
+              <div class="flex items-start justify-between gap-2 mb-2.5">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  ${isStarred ? `
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-gradient-to-r from-[#F6C85F] to-[#E8A838] text-oceanDeep shadow-xs">
+                      ⭐ 詩涵星星推薦
+                    </span>
+                  ` : ''}
+
+                  <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium ${
+                    isGwangalli
+                      ? 'bg-[#E3F3F8] text-horizonTeal'
+                      : 'bg-[#EEF1F6] text-oceanDeep'
+                  }">
+                    ${isGwangalli ? '🌊 廣安里' : '🏙️ 西面・田浦'}
+                  </span>
+
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-white border border-seaBreeze/30 text-oceanDeep/80">
+                    ${place.category === 'cafe' ? '☕' : '🍚'} ${escapeHtml(place.subCategory)}
+                  </span>
+
+                  ${place.rating ? `
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-white text-[#B87A14] border border-starGold/40">
+                      ${escapeHtml(place.rating)}
+                    </span>
+                  ` : ''}
+
+                  ${place.soloFirst && !isStarred ? `
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-sunsetCoral/15 text-[#C9643B] border border-sunsetCoral/30">
+                      ✨ 一人零壓力
+                    </span>
+                  ` : ''}
+                </div>
+
+                <!-- Star & Heart Bookmark Buttons -->
+                <div class="flex items-center gap-1 shrink-0">
+                  <button type="button" onclick="event.stopPropagation(); toggleStar(${place.id})"
+                          aria-label="星星推薦"
+                          title="${isStarred ? '取消星星推薦' : '設為星星推薦'}"
+                          class="w-8 h-8 rounded-full flex items-center justify-center transition ${
+                            isStarred
+                              ? 'bg-[#FFF5D6] text-[#E8A838] scale-105 shadow-2xs'
+                              : 'bg-seaMistTop/80 text-oceanDeep/35 hover:text-[#E8A838] hover:bg-[#FFF5D6]/70'
+                          }">
+                    ${isStarred ? '⭐' : '☆'}
+                  </button>
+                  <button type="button" onclick="event.stopPropagation(); toggleFavorite(${place.id})"
+                          aria-label="加入收藏"
+                          title="${isFav ? '取消收藏' : '加入收藏'}"
+                          class="w-8 h-8 rounded-full flex items-center justify-center transition ${
+                            isFav
+                              ? 'bg-sunsetCoral/15 text-sunsetCoral scale-105'
+                              : 'bg-seaMistTop/80 text-oceanDeep/40 hover:text-sunsetCoral hover:bg-sunsetCoral/10'
+                          }">
+                    ${isFav ? '❤️' : '🤍'}
+                  </button>
+                </div>
+              </div>
+
+              <!-- Title -->
+              <h3 class="font-serif-title text-lg font-bold text-oceanDeep group-hover:text-horizonTeal transition leading-snug mb-2">
+                ${escapeHtml(place.name)}
+              </h3>
+
+              <!-- Special Callout Badges (e.g., 🥖 土耳其麵包必點 / ⏰ 早上 10:00 就要去) -->
+              ${specialBadges.length > 0 ? `
+                <div class="flex flex-wrap gap-1.5 mb-3">
+                  ${specialBadges.map(b => `
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs ${getHighlightBadgeClasses(b.style)}">
+                      <span>${b.icon}</span>
+                      <span>${escapeHtml(b.text)}</span>
+                    </span>
+                  `).join('')}
+                </div>
+              ` : ''}
+
+              <!-- Solo Note -->
+              <p class="text-xs sm:text-sm text-oceanDeep/80 leading-relaxed mb-3.5 line-clamp-3">
+                ${escapeHtml(place.soloNote)}
+              </p>
+
+              <!-- Signature Box -->
+              <div class="rounded-xl bg-sandWarm/85 border border-sunsetCoral/15 px-3 py-2 mb-3.5">
+                <span class="text-[11px] font-semibold text-sunsetCoral block mb-0.5">推薦必點</span>
+                <p class="text-xs text-oceanDeep/90 line-clamp-2">${escapeHtml(place.signature)}</p>
+              </div>
+            </div>
+
+            <!-- Card Footer: Hours, Visited Checkbox & Map Shortcut -->
+            <div class="pt-3 border-t border-seaBreeze/15 flex items-center justify-between gap-2 text-xs">
+              <div class="text-oceanDeep/65 truncate flex items-center gap-1" title="${escapeHtml(place.hours)}">
+                <span>🕒</span>
+                <span class="truncate">${escapeHtml(place.hours)}</span>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0" onclick="event.stopPropagation()">
+                <label class="inline-flex items-center gap-1 cursor-pointer select-none px-2 py-1 rounded-full ${
+                  isVisited ? 'bg-horizonTeal/15 text-horizonTeal font-semibold' : 'hover:bg-seaMistTop text-oceanDeep/65'
+                } transition">
+                  <input type="checkbox" ${isVisited ? 'checked' : ''} onchange="toggleVisited(${place.id})"
+                         class="w-3.5 h-3.5 rounded accent-horizonTeal cursor-pointer" />
+                  <span>${isVisited ? '已踩點' : '踩點'}</span>
+                </label>
+
+                <a href="${getGoogleMapsUrl(place)}" target="_blank" rel="noopener noreferrer"
+                   title="開啟 Google Maps"
+                   class="px-2.5 py-1 rounded-full bg-seaMistTop hover:bg-oceanDeep hover:text-white text-oceanDeep font-medium transition">
+                  地圖 ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 5. FILTER & ITINERARY INTERACTIONS
+    // =========================================================================
+    function setPrimaryFilter(filter) {
+      state.primaryFilter = filter;
+      document.querySelectorAll('.primary-btn').forEach(btn => {
+        const f = btn.dataset.filter;
+        const isActive = f === filter;
+        if (f === 'starred') {
+          btn.className = isActive
+            ? 'primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition bg-gradient-to-r from-[#F6C85F] to-[#E8A838] text-oceanDeep shadow-sm'
+            : 'primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition bg-[#FFF8E7] text-[#A86B10] border border-starGold/60 hover:bg-starGold/20';
+        } else {
+          btn.className = isActive
+            ? 'primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-oceanDeep text-white shadow-sm'
+            : 'primary-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-seaMistTop text-oceanDeep hover:bg-seaBreeze/20';
+        }
+      });
+      renderPlaces();
+    }
+
+    function setTypeFilter(type) {
+      state.typeFilter = type;
+      document.querySelectorAll('.type-btn').forEach(btn => {
+        const isActive = btn.dataset.type === type;
+        if (isActive) {
+          btn.className = 'type-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition bg-horizonTeal text-white shadow-sm';
+        } else {
+          const borderClass = btn.dataset.type === 'soloFirst' ? 'border-sunsetCoral/40 hover:border-sunsetCoral' : 'border-seaBreeze/30 hover:border-horizonTeal';
+          btn.className = `type-btn px-3.5 py-1.5 rounded-full text-xs font-medium transition bg-white text-oceanDeep/80 border ${borderClass}`;
+        }
+      });
+      renderPlaces();
+    }
+
+    function handleSearchInput(val) {
+      state.searchQuery = val;
+      const clearBtn = document.getElementById('clear-search-btn');
+      if (val.trim().length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+      renderPlaces();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById('search-input');
+      input.value = '';
+      handleSearchInput('');
+    }
+
+    function resetAllFilters() {
+      state.primaryFilter = 'all';
+      state.typeFilter = 'all';
+      clearSearch();
+      setPrimaryFilter('all');
+      setTypeFilter('all');
+    }
+
+    function switchItineraryTab(tab) {
+      const btnGwangalli = document.getElementById('tab-itin-gwangalli');
+      const btnSeomyeon = document.getElementById('tab-itin-seomyeon');
+      const panelGwangalli = document.getElementById('itin-panel-gwangalli');
+      const panelSeomyeon = document.getElementById('itin-panel-seomyeon');
+
+      if (tab === 'gwangalli') {
+        btnGwangalli.className = 'px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition bg-oceanDeep text-white shadow-sm';
+        btnSeomyeon.className = 'px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition text-oceanDeep/75 hover:text-oceanDeep';
+        panelGwangalli.classList.remove('hidden');
+        panelGwangalli.classList.add('grid');
+        panelSeomyeon.classList.add('hidden');
+        panelSeomyeon.classList.remove('grid');
+      } else {
+        btnSeomyeon.className = 'px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition bg-oceanDeep text-white shadow-sm';
+        btnGwangalli.className = 'px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition text-oceanDeep/75 hover:text-oceanDeep';
+        panelSeomyeon.classList.remove('hidden');
+        panelSeomyeon.classList.add('grid');
+        panelGwangalli.classList.add('hidden');
+        panelGwangalli.classList.remove('grid');
+      }
+    }
+
+    function jumpToPlace(placeId) {
+      const currentlyVisible = getFilteredPlaces().some(p => p.id === placeId);
+      if (!currentlyVisible) {
+        resetAllFilters();
+      }
+
+      setTimeout(() => {
+        const card = document.getElementById(`place-card-${placeId}`);
+        if (card) {
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          card.classList.remove('card-highlight-pulse');
+          void card.offsetWidth;
+          card.classList.add('card-highlight-pulse');
+        }
+      }, 60);
+    }
+
+    // =========================================================================
+    // 6. STARRED, FAVORITES, VISITED & POCKET LIST DRAWER
+    // =========================================================================
+    function toggleStar(placeId) {
+      const place = state.places.find(p => p.id === placeId);
+      if (!place) return;
+      place.starred = !place.starred;
+      state.starOverrides[placeId] = place.starred;
+      saveState();
+      renderPlaces();
+      if (state.activeModalPlaceId === placeId) {
+        openDetailModal(placeId);
+      }
+      showToast(
+        place.starred ? `已將「${place.name}」加入 ⭐ 詩涵星星推薦` : `已取消「${place.name}」的星星標記`,
+        place.starred ? '⭐' : '☆'
+      );
+    }
+
+    function toggleFavorite(placeId) {
+      const idx = state.favorites.indexOf(placeId);
+      const place = state.places.find(p => p.id === placeId);
+      if (idx === -1) {
+        state.favorites.push(placeId);
+        showToast(`已將「${place ? place.name : ''}」加入獨旅口袋清單`, '❤️');
+      } else {
+        state.favorites.splice(idx, 1);
+        showToast(`已從獨旅口袋清單移除`, '🤍');
+      }
+      saveState();
+      renderPlaces();
+      renderPocketDrawer();
+      if (state.activeModalPlaceId === placeId) {
+        updateModalActionButtons(placeId);
+      }
+    }
+
+    function toggleVisited(placeId) {
+      const idx = state.visited.indexOf(placeId);
+      const place = state.places.find(p => p.id === placeId);
+      if (idx === -1) {
+        state.visited.push(placeId);
+        showToast(`恭喜踩點「${place ? place.name : ''}」！`, '✨');
+      } else {
+        state.visited.splice(idx, 1);
+      }
+      saveState();
+      renderPlaces();
+      renderPocketDrawer();
+      if (state.activeModalPlaceId === placeId) {
+        updateModalActionButtons(placeId);
+      }
+    }
+
+    function togglePocketDrawer(open) {
+      const overlay = document.getElementById('pocket-drawer-overlay');
+      if (open) {
+        renderPocketDrawer();
+        overlay.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      } else {
+        overlay.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+    }
+
+    function renderPocketDrawer() {
+      const container = document.getElementById('pocket-list-container');
+      const summaryText = document.getElementById('pocket-summary-text');
+      const favPlaces = state.places.filter(p => state.favorites.includes(p.id));
+
+      summaryText.textContent = `已收藏 ${favPlaces.length} 間 · 總踩點 ${state.visited.length} 間`;
+
+      if (favPlaces.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-14 px-4">
+            <div class="text-4xl mb-3">🐚</div>
+            <p class="font-serif-title font-bold text-oceanDeep mb-1">口袋清單還是空的喔</p>
+            <p class="text-xs text-oceanDeep/65 leading-relaxed">在喜歡的海景咖啡館或一人餐廳右上角點選「🤍」，就能收進專屬的釜山獨旅口袋清單！</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = favPlaces.map(place => {
+        const isVisited = state.visited.includes(place.id);
+        return `
+          <div class="rounded-2xl bg-white p-4 border ${place.starred ? 'border-starGold/60 bg-[#FFFDF7]' : 'border-seaBreeze/25'} shadow-xs">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  ${place.starred ? '<span class="text-[11px] font-bold text-[#A86B10]">⭐ 星星推薦</span>' : ''}
+                  <span class="text-[11px] font-medium text-horizonTeal">${place.area === 'gwangalli' ? '🌊 廣安里' : '🏙️ 西面・田浦'} · ${escapeHtml(place.subCategory)}</span>
+                </div>
+                <h4 class="font-serif-title font-bold text-oceanDeep text-sm mt-0.5">${escapeHtml(place.name)}</h4>
+              </div>
+              <button onclick="toggleFavorite(${place.id})" class="text-xs text-oceanDeep/45 hover:text-sunsetCoral px-1.5 py-0.5" title="移除收藏">✕</button>
+            </div>
+            <p class="text-xs text-oceanDeep/70 mt-1.5 line-clamp-1">必點：${escapeHtml(place.signature)}</p>
+            <div class="flex items-center justify-between mt-3 pt-2.5 border-t border-seaBreeze/15 text-xs">
+              <label class="inline-flex items-center gap-1.5 cursor-pointer text-oceanDeep/80">
+                <input type="checkbox" ${isVisited ? 'checked' : ''} onchange="toggleVisited(${place.id})" class="rounded accent-horizonTeal" />
+                <span>${isVisited ? '✅ 已踩點完成' : '標記已踩點'}</span>
+              </label>
+              <div class="flex items-center gap-2">
+                <button onclick="togglePocketDrawer(false); jumpToPlace(${place.id})" class="text-horizonTeal hover:underline">查看卡片</button>
+                <a href="${getGoogleMapsUrl(place)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-full bg-seaMistTop text-oceanDeep font-medium hover:bg-oceanDeep hover:text-white transition">地圖 ↗</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function copyPocketSummary() {
+      const favPlaces = state.places.filter(p => state.favorites.includes(p.id));
+      const targetList = favPlaces.length > 0 ? favPlaces : state.places.filter(p => p.starred);
+      const headerTitle = favPlaces.length > 0
+        ? '🌊 釜山冬日獨旅口袋清單 (12/20–12/26)'
+        : '⭐ 釜山冬日獨旅｜詩涵星星推薦清單 (12/20–12/26)';
+
+      const lines = [
+        headerTitle,
+        '----------------------------------------',
+        ...targetList.map((p, idx) => {
+          const starMark = p.starred ? '⭐ ' : '';
+          const status = state.visited.includes(p.id) ? '[已踩點] ' : '';
+          const specialNotes = (p.highlightBadges || []).map(b => `${b.icon}${b.text}`).join(' / ');
+          return `${idx + 1}. ${status}${starMark}${p.name} (${p.area === 'gwangalli' ? '廣安里' : '西面・田浦'})${specialNotes ? `\n   重點：${specialNotes}` : ''}\n   必點：${p.signature}\n   地圖：${getGoogleMapsUrl(p)}`;
+        })
+      ];
+      copyTextToClipboard(
+        lines.join('\n'),
+        favPlaces.length > 0
+          ? '已複製你的獨旅口袋清單，可直接貼到 LINE 分享給朋友！'
+          : '目前口袋清單為空，已為你複製「⭐ 詩涵星星推薦」精選清單！'
+      );
+    }
+
+    function copyTextToClipboard(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg, '📋');
+      } catch (err) {
+        showToast('複製失敗，請手動選取複製', '⚠️');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // =========================================================================
+    // 7. PLACE DETAIL MODAL
+    // =========================================================================
+    function openDetailModal(placeId) {
+      const place = state.places.find(p => p.id === placeId);
+      if (!place) return;
+      state.activeModalPlaceId = placeId;
+
+      const badgesEl = document.getElementById('modal-badges');
+      badgesEl.innerHTML = `
+        ${place.starred ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-gradient-to-r from-[#F6C85F] to-[#E8A838] text-oceanDeep">⭐ 詩涵星星推薦</span>' : ''}
+        <span class="px-2.5 py-0.5 rounded-full text-xs font-medium ${place.area === 'gwangalli' ? 'bg-horizonTeal text-white' : 'bg-oceanDeep text-white'}">
+          ${place.area === 'gwangalli' ? '🌊 廣安里 Gwangalli' : '🏙️ 西面・田浦 Seomyeon'}
+        </span>
+        ${place.rating ? `<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white text-[#A86B10] border border-starGold/50">${escapeHtml(place.rating)}</span>` : ''}
+        ${place.soloFirst && !place.starred ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sunsetCoral text-white">✨ 一人零壓力</span>' : ''}
+      `;
+
+      const specialTagsEl = document.getElementById('modal-special-tags');
+      const specialBadges = Array.isArray(place.highlightBadges) ? place.highlightBadges : [];
+      if (specialBadges.length > 0) {
+        specialTagsEl.innerHTML = specialBadges.map(b => `
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs ${getHighlightBadgeClasses(b.style)}">
+            <span>${b.icon}</span>
+            <span>${escapeHtml(b.text)}</span>
+          </span>
+        `).join('');
+        specialTagsEl.classList.remove('hidden');
+        specialTagsEl.classList.add('flex');
+      } else {
+        specialTagsEl.classList.add('hidden');
+        specialTagsEl.classList.remove('flex');
+      }
+
+      document.getElementById('modal-title').textContent = place.name;
+      document.getElementById('modal-subtitle').textContent = place.subCategory;
+      document.getElementById('modal-solo-note').textContent = place.soloNote;
+      document.getElementById('modal-signature').textContent = place.signature;
+      document.getElementById('modal-hours').textContent = place.hours;
+      document.getElementById('modal-address').textContent = place.address;
+      document.getElementById('modal-maps-link').href = getGoogleMapsUrl(place);
+
+      updateModalActionButtons(placeId);
+
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function updateModalActionButtons(placeId) {
+      const place = state.places.find(p => p.id === placeId);
+      const isStarred = Boolean(place && place.starred);
+      const isFav = state.favorites.includes(placeId);
+      const isVisited = state.visited.includes(placeId);
+
+      const starBtn = document.getElementById('modal-star-btn');
+      starBtn.className = isStarred
+        ? 'px-3 py-2 rounded-full text-xs font-bold border border-starGold bg-[#FFF7E0] text-[#9E6308] transition flex items-center gap-1'
+        : 'px-3 py-2 rounded-full text-xs font-medium border border-seaBreeze/40 bg-white text-oceanDeep hover:border-starGold transition flex items-center gap-1';
+      starBtn.innerHTML = isStarred ? '<span>⭐</span><span>已加星星</span>' : '<span>☆</span><span>加星星</span>';
+
+      const favBtn = document.getElementById('modal-fav-btn');
+      favBtn.className = isFav
+        ? 'px-3 py-2 rounded-full text-xs font-medium border border-sunsetCoral bg-sunsetCoral/15 text-sunsetCoral transition flex items-center gap-1'
+        : 'px-3 py-2 rounded-full text-xs font-medium border border-seaBreeze/40 bg-white text-oceanDeep hover:border-sunsetCoral transition flex items-center gap-1';
+      favBtn.innerHTML = isFav ? '<span>❤️</span><span>已收藏</span>' : '<span>🤍</span><span>收藏</span>';
+
+      const visitBtn = document.getElementById('modal-visit-btn');
+      visitBtn.className = isVisited
+        ? 'px-3 py-2 rounded-full text-xs font-medium border border-horizonTeal bg-horizonTeal/15 text-horizonTeal transition flex items-center gap-1'
+        : 'px-3 py-2 rounded-full text-xs font-medium border border-seaBreeze/40 bg-white text-oceanDeep hover:border-horizonTeal transition flex items-center gap-1';
+      visitBtn.innerHTML = isVisited ? '<span>✅</span><span>已踩點</span>' : '<span>📍</span><span>踩點</span>';
+    }
+
+    function toggleStarFromModal() {
+      if (state.activeModalPlaceId != null) {
+        toggleStar(state.activeModalPlaceId);
+      }
+    }
+
+    function toggleFavoriteFromModal() {
+      if (state.activeModalPlaceId != null) {
+        toggleFavorite(state.activeModalPlaceId);
+      }
+    }
+
+    function toggleVisitedFromModal() {
+      if (state.activeModalPlaceId != null) {
+        toggleVisited(state.activeModalPlaceId);
+      }
+    }
+
+    function copyModalAddress() {
+      const addr = document.getElementById('modal-address').textContent;
+      copyTextToClipboard(addr, '已複製店家地址！');
+    }
+
+    function closeDetailModal(event) {
+      if (event && event.target !== event.currentTarget) return;
+      const modal = document.getElementById('detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      state.activeModalPlaceId = null;
+      document.body.style.overflow = '';
+    }
+
+    // =========================================================================
+    // 8. ADD CUSTOM PLACE MODAL
+    // =========================================================================
+    function openAddModal() {
+      const modal = document.getElementById('add-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAddModal(event) {
+      if (event && event.target !== event.currentTarget) return;
+      const modal = document.getElementById('add-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function handleAddPlace(event) {
+      event.preventDefault();
+      const form = event.target;
+      const formData = new FormData(form);
+
+      const area = formData.get('area');
+      const category = formData.get('category');
+      const customSub = (formData.get('subCategory') || '').trim();
+      const isStarred = formData.get('starred') === 'on';
+
+      const newPlace = {
+        id: Date.now(),
+        name: formData.get('name').trim(),
+        area: area,
+        areaLabel: area === 'gwangalli' ? '廣安里 Gwangalli' : '西面・田浦 Seomyeon',
+        category: category,
+        subCategory: customSub || (category === 'cafe' ? '療癒咖啡烘焙・私藏' : '一人獨食正餐・私藏'),
+        starred: isStarred,
+        soloFirst: formData.get('soloFirst') === 'on',
+        address: formData.get('address').trim(),
+        hours: (formData.get('hours') || '').trim() || '依現場營業為準',
+        signature: (formData.get('signature') || '').trim() || '招牌人氣餐點與特調飲品',
+        soloNote: (formData.get('soloNote') || '').trim() || '從《釜山濟州 · 詩涵》地圖補充的私藏好店，適合獨旅慢慢探索。',
+        isCustom: true
+      };
+
+      state.places.unshift(newPlace);
+      saveState();
+      form.reset();
+      closeAddModal();
+      renderPlaces();
+      showToast(`已成功新增「${newPlace.name}」！`, isStarred ? '⭐' : '🎉');
+    }
+
+    // =========================================================================
+    // 9. INITIALIZATION & KEYBOARD ESCAPE
+    // =========================================================================
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeDetailModal();
+        closeAddModal();
+        togglePocketDrawer(false);
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      renderPlaces();
+    });
+  </script>
+</body>
+</html>
